@@ -1,8 +1,10 @@
 {
   "name": "Helldivers Training Manual",
-  "version": "0.2",
+  "description": "Practice Helldivers 2 stratagem codes in the Chrome side panel. All stratagems, speed bonus scoring and combos.",
+  "version": "0.3.0",
   "manifest_version": 3,
-  "permissions": ["sidePanel", "storage"],
+  "minimum_chrome_version": "114",
+  "permissions": ["sidePanel"],
   "side_panel": {
     "default_path": "./index.html"
   },

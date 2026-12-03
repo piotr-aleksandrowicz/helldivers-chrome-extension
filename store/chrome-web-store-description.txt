@@ -1,0 +1,63 @@
+CHROME WEB STORE LISTING: Helldivers Training Manual
+Paste each block below into the matching field in the Developer Dashboard.
+The Store takes plain text only (no markdown). Limits: summary 132 chars, description 16,000 chars.
+
+
+=== SUMMARY (comes from "description" in public/manifest.json) ===
+
+Practice Helldivers 2 stratagem codes in the Chrome side panel. All stratagems, speed bonus scoring and combos.
+
+
+=== DETAILED DESCRIPTION ===
+
+You ever feel like you lack freedom during a boring meeting in front of your monitor?
+
+Then Helldiver, it is your happy day as you can train your skills during those. Just open up your Chrome side panel and improve your FREEDOM.
+
+WHAT YOU GET
+- All 81 stratagems from the Helldivers wiki code table: Support Weapons, Orbital Cannons, Hangar, Bridge, Engineering Bay, Robotics Workshop and Mission Stratagems
+- Practice Selected Stratagems: pick one and drill it until your fingers do it on their own
+- Practice Random Stratagems: endless random stratagems against a time bank that grows with every success
+- Speed scoring: the quicker you finish a stratagem for its length, the more bonus points you get. Longer stratagems are worth more.
+- Combo, Best Score, Best Time and Best Combo counters
+
+HOW TO PLAY
+- Open the Chrome side panel menu and pick Helldivers Training Manual
+- Click the panel once, then use WASD or the arrow keys
+- The timer starts on your first arrow. One wrong arrow fails the stratagem and resets your streak.
+
+PRIVACY
+No accounts, no ads, no tracking. The extension makes no network requests and stores nothing. The only permission it asks for is the side panel.
+
+Fan project. Not affiliated with or endorsed by Arrowhead Game Studios or Sony Interactive Entertainment. Helldivers is a trademark of its owners.
+
+
+=== RELEASE NOTES / CHANGELOG ===
+
+Release Notes for version 0.3.0:
+- added the 25 missing stratagems, all 81 from the wiki code table are in now (Bastion, Commando, Portable Hellbomb, Hover Pack, Emancipator Exosuit, Flame Sentry, Anti-Tank Mines and more)
+- fixed wrong codes for Autocannon, Quasar Cannon, Ballistic Shield Backpack and Shield Generator Relay
+- new points system: every stratagem gives points for its length, plus a speed bonus when you beat the par time for that length
+- new Score and Best Score counters, and the points of your last stratagem are shown under them
+- Practice Selected Stratagems has no time limit anymore (it used to fail silently after 3 seconds)
+- the timer now measures real time, so times and bonuses are accurate
+- WASD works with Caps Lock and Shift, holding a key no longer repeats
+- while the stratagem list is open, the arrow keys scroll it instead of counting as stratagem input
+- new Helldivers one-liners when you score or lose (corny on purpose)
+- fixed the Anti-Materiel Rifle icon, the Rocket Sentry name and a few typos
+- dropdown and layout fixes
+- removed the unused "storage" permission
+
+Release Notes for version 0.2:
+- added all the stratagems
+- small css fixes
+
+
+=== DEVELOPER DASHBOARD NOTES (not shown to users) ===
+
+Single purpose: Train stratagem input codes for the game Helldivers 2 in a Chrome side panel.
+Permission justification, sidePanel: the whole extension is a side panel.
+Data usage: collects no user data. All checkboxes stay unchecked.
+Removed in 0.3.0: "storage" permission (it was requested but never used). Removing a permission does not trigger a new permission prompt for existing users.
+Minimum Chrome version: 114 (side panel API), set in the manifest.
+Upload: npm run package, then upload build.zip.
